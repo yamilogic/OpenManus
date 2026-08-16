@@ -5,6 +5,8 @@ from app.agent.manus import Manus
 from app.logger import logger
 
 
+import utils.transport
+import utils.session
 async def main():
     # Parse command line arguments
     parser = argparse.ArgumentParser(description="Run Manus agent with a prompt")
